@@ -1,7 +1,7 @@
 # Marvel's Guardians of the Galaxy — Greek Translation patcher (G14VVH5)
 
 Source code of `GOTG_Greek_Patcher.exe`, the installer of the Greek translation mod on Nexus Mods
-([LINK TO MOD PAGE]).
+(https://www.nexusmods.com/marvelsguardiansofthegalaxy/mods/17?tab=description).
 
 ## What it does
 The patcher rebuilds the game's own text resources on the user's machine:
